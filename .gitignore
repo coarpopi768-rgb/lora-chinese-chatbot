@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# 虚拟环境
+venv/
+.venv/
+
+# 环境变量
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# 日志
+*.log
+
+# LoRA训练输出
+outputs/
+
+# HuggingFace缓存
+.cache/
+huggingface/
+
+# TensorBoard
+runs/
+
+# 模型文件
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# 临时文件
+temp/
+tmp/
